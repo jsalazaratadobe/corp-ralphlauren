@@ -190,7 +190,7 @@ function initTheme(tools) {
       const s = localStorage.getItem(THEME_KEY);
       if (s === 'light' || s === 'dark') return s;
     } catch (e) { /* ignore */ }
-    return matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    return 'light';
   };
   const set = (s) => {
     if (s !== 'light' && s !== 'dark') return;
